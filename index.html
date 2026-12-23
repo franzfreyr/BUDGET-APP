@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#3E5C4A">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BUDGET">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>BUDGET</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <h1>BUDGET <span id="hst" class="hst"></span></h1>
+  <div class="modes" id="modes"><button data-m="fin" class="on">Finanças</button><button data-m="shop">Compras</button><button data-m="settings">Settings</button></div>
+  <div class="monthnav">
+    <button id="prev" aria-label="Mês anterior">‹</button>
+    <span id="monthlabel"></span>
+    <button id="next" aria-label="Mês seguinte">›</button>
+  </div>
+</header>
+<nav class="tabs" id="tabs">
+  <button data-v="mes" class="on">Mês</button>
+  <button data-v="add">Adicionar</button>
+  <button data-v="registo">Registo</button>
+  <button data-v="ano">Ano</button>
+</nav>
+<main id="app"></main>
+<div id="lock" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
